@@ -1,5 +1,3 @@
-# Akumo Platform
-
 ## What is Akumo Platform?
 
 The Akumo Platform is awesome and new way to create, automate and test Enterprise applications. 
