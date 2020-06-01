@@ -5,7 +5,14 @@ If you are a developer and have a git installed in your SO you could easily clon
 Either if you cloned or download ( and unzip ) the .zip file, you'll see the follow structure:
 
 ```bash
-
+akumo
+  |
+   -- examples
+  |
+   -- ext
+  |
+  | 
+   akumo.exe
 
 ```
 
