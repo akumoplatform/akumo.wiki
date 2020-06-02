@@ -1,6 +1,6 @@
 ## Download
 
-If you are a **developer** and have a git installed in your SO you could easily **clone this repository**, otherwise you can download the entire repo like a **.zip file**.
+If you are a **developer** and have a git installed in your SO you could easily **clone this repository**, otherwise you can download the entire repo like a **.zip file**. You can find the platform available to Linux, MacOs and Windows.
 
 Either if you cloned or download ( _and unzip_ ) the .zip file, you'll see the follow structure:
 
@@ -8,6 +8,8 @@ Either if you cloned or download ( _and unzip_ ) the .zip file, you'll see the f
 akumo
   |
    -- examples
+     |
+      __ server
   |
    -- ext
   |
