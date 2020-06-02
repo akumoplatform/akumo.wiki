@@ -28,4 +28,4 @@ The better is reach all those features using a simple and powerful approach.
 To learn more we suggest looking at this three sources:
 * Its wiki itself
 * The **example** folder in akumo's installation directory
-* The documentation oficial at **doc** folder in akumo's installation directory 
+* The API's documentation at **<AKUMO_HOME>/doc** folder in akumo's installation directory 
