@@ -1,6 +1,6 @@
 ## Download
 
-If you are a **developer** and have a git installed in your SO you could easily **clone this repository**, otherwise you can download the entire repo like a **.zip file**. You can find the platform available to Linux, MacOs and Windows.
+If you have a git installed you could easily **clone this repository**, otherwise you can download the entire repo like a **.zip file**. You can find the platform available to **Linux**, **MacOs** and **Windows**.
 
 Either if you cloned or download ( _and unzip_ ) the .zip file, you'll see the follow structure:
 
@@ -48,3 +48,8 @@ Go to **AKUMO_HOME** directory and then type it:
 ```bash
 akumo version
 ``` 
+The expected result will be something like this:
+
+```bash
+Akumo Platform v0.1.0
+```
