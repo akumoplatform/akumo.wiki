@@ -12,10 +12,20 @@ Moreover the Platform is so easy to extend and reuse, by the way all technology 
 
 ## Why Akumo Plataform?
 
-With Akumo you should save a lot the time of development, maintenance and running tests.
+Akumo give you the possibility to save a lot the time of development, maintenance and running tests.
+As we see above the three pillars: Simplicity, Reusability and Extensibility will delivery all advantages of easily building complex automation or even systems to accomplish tasks as: 
+* test microservices environment
+* automation of process
+* stress tests
+* measuring performance
+* test functional behavior
+* scheduling tasks
+
+The better is reach all those features using a simple and powerful approach.
 
 ## Where to learn more?
 
-Follow this wiki that is very objective and short, then you could create, in very easy and fun way, yours own scripts to automate and test systems.
-
-You could see and try follow the examples in this repository also, although we strongly recommend that you follow the wiki before, its is, as a said, very objective and short.
+To learn more we suggest you goes to this three sources:
+* Its wiki itself
+* The **example** folder in akumo's installation directory
+* The documentation oficial at **doc** folder in akumo's installation directory 
