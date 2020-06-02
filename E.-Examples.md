@@ -35,7 +35,7 @@ Also here we need some pre-requisites to run it:
 1. Firstly the needed either have JAVA (at least 8) and maven installed. 
 2. Docker and Docker-Compose running
 
-Filled these requirements the next step is navigate to '/examples/server' folder and type it:
+Filled these requirements the next step is navigate to '<AKUMO_HOME>/examples/server' folder and type it:
 
 ```bash
 docker-compose up -d
@@ -52,7 +52,6 @@ java -jar ./target/server.jar
 ```
 If everything is ok the next step is easier:
 
-To run:
 ```bash
 akumo run --input:User/someone/akumo/examples/httpsAndDocker/script.js
 ```
