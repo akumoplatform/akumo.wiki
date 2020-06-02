@@ -25,7 +25,7 @@ The better is reach all those features using a simple and powerful approach.
 
 ## Where to learn more?
 
-To learn more we suggest you goes to this three sources:
+To learn more we suggest looking at this three sources:
 * Its wiki itself
 * The **example** folder in akumo's installation directory
 * The documentation oficial at **doc** folder in akumo's installation directory 
