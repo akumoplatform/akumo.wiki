@@ -1,6 +1,10 @@
 We decided split this section in three parts that regard to three levels of complexity. 
+<br>
+Firstly we goes see the most basic tasks then we'll moving to the most complex examples.
 
-Firstly we goes see the most basic tasks then we'll moving to the most complex examples. Thus let's go.
+### Index
+1. [Security](https://github.com/akumoplatform/akumo/wiki/E.-Examples/_edit#security)
+2. Https and Process
 
 ## Security
 
@@ -17,3 +21,34 @@ console.log(`The value stored on gamil.user key: ${context.getProperty('gmail.us
 ```
 This values are persisted in a file system so you can reuse across yours scripts.<br>
 If we try add an existente key it will be replaced. 
+
+## Https and Process
+
+This example is a little bit more complex than one we saw before. Here we'll handle with Https calls and Process.
+<br>
+Also here we need some pre-requisites to run it:
+
+1. Firstly the needed either have JAVA (at least 8) and maven installed. 
+2. Docker and Docker-Compose running
+
+Filled these requirements the next step is navigate to '/examples/server' folder and type it:
+
+```bash
+docker-compose up -d
+```
+After we need get up one Spring-boot application:
+
+```bash
+mvn clean install
+```
+And then: 
+
+```bash
+java -jar ./target/server.jar
+```
+If everything is ok the next step is easier:
+
+```bash
+akumo 
+```
+ 
