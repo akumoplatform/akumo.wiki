@@ -4,7 +4,7 @@ Firstly we goes see the most basic tasks then we'll moving to the most complex e
 
 ### Index
 1. [Security](https://github.com/akumoplatform/akumo/wiki/E.-Examples/_edit#security)
-2. Https and Process
+2. [Https and Process](https://github.com/akumoplatform/akumo/wiki/E.-Examples#https-and-process)
 
 ## Security
 
@@ -20,7 +20,11 @@ context.setProperty('gmail.password', 'password');
 console.log(`The value stored on gamil.user key: ${context.getProperty('gmail.user')}`);
 ```
 This values are persisted in a file system so you can reuse across yours scripts.<br>
-If we try add an existente key it will be replaced. 
+If we try add an existente key it will be replaced. <br>
+To run:
+```bash
+akumo run --input:User/someone/akumo/examples/security/script.js
+```
 
 ## Https and Process
 
@@ -48,7 +52,8 @@ java -jar ./target/server.jar
 ```
 If everything is ok the next step is easier:
 
+To run:
 ```bash
-akumo 
+akumo run --input:User/someone/akumo/examples/httpsAndDocker/script.js
 ```
- 
+
