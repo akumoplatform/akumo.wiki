@@ -53,6 +53,6 @@ java -jar ./target/server.jar
 If everything is ok the next step is easier:
 
 ```bash
-akumo run --input:User/someone/akumo/examples/httpsAndDocker/script.js
+akumo run --input:/User/someone/akumo/examples/httpsAndDocker/script.js
 ```
 
