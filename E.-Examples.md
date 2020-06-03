@@ -1,4 +1,10 @@
-We decided split this section in three parts that regard to three levels of complexity. 
+We decided split this section in three parts that regard to three levels of complexity.<br>
+Most of time to run the examples what you need is just something like this command bellow:
+
+```bash
+akumo run --input:/putHereThePathOfAkumoHomeUser/example/something/script.js
+```
+ 
 <br>
 Firstly we goes see the most basic tasks then we'll moving to the most complex examples.
 
@@ -21,14 +27,11 @@ console.log(`The value stored on gamil.user key: ${context.getProperty('gmail.us
 ```
 This values are persisted in a file system so you can reuse across yours scripts.<br>
 If we try add an existente key it will be replaced. <br>
-To run:
-```bash
-akumo run --input:User/someone/akumo/examples/security/script.js
-```
 
 ## Https and Process
 
-This example is a little bit more complex than one we saw before. Here we'll handle with Https calls and Process.
+This example is a little bit more complex than one we saw before. Here we'll handle with Https calls and Process.<br>
+The goal of script 
 <br>
 Also here we need some pre-requisites to run it:
 
@@ -55,4 +58,40 @@ If everything is ok the next step is easier:
 ```bash
 akumo run --input:/User/someone/akumo/examples/httpsAndDocker/script.js
 ```
+Now let's take a closer at the script:
 
+### /examples/httpsAndDocker/script.js
+```javascript
+Import.rel('/examples/httpsAndDocker/functions.js');
+
+console.time();
+
+let tokenizer = new Tokenizer();
+let context = setContext();
+let https = setUp();
+
+createData();
+
+let orderResponse = makeAnOrder();
+let dockerLsResult = new Process().args(['docker', 'ps']).run(tokenizer.simple);
+
+print(dockerLsResult.rows);
+
+let postgresProcess = buildPostgresProcess();
+while (true) {
+    if (postgresProcess.run(tokenizer.simple).rows.length >= 4) {
+        console.log('payment success...');
+        break;
+
+    }
+
+}
+console.timeLog();
+
+```
+In the first line we can see the use of **Import** class. Basically this class has to kind of imports: **absolute** and **relative**, these methods are implemented in **abs('path') **and **rel('path') **respectively. Where relative is always from AKUMO_HOME variable. <br>
+How we can see in this script we are importing a file from a relative path.
+```javascript
+Import.rel('/examples/httpsAndDocker/functions.js');
+
+```
