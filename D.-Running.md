@@ -7,12 +7,11 @@ cd <AKUMO_HOME>
 Then execute this:
 _Window_
 ```bash
-akumo run --input:/Users/somefolder/somescript.js
-
+akumo run --input:C:\somefolder\somescript.js
 ```
 _Like Unix_
 ```bash
-./akumo --input:C:\somefolder\somescript.js
+./akumo --input:/Users/somefolder/somescript.js
 
 ```
 As you can realized the **--input** means the js script file that we are trying run.
