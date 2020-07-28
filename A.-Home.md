@@ -11,6 +11,7 @@ Any feedback could be made by email:
 <b><i>akumoplatform@gmail.com</i></b>
 
 <p>
-Tópics:
+Topics covered on example section:
+
 </p>
 
