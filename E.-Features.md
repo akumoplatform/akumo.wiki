@@ -19,7 +19,7 @@ And then run the following command:
 akumo --statement:"hello()"
 ```
 
-### Learn by Examples
+### Core API
 
-We decided create topics based on practical examples to present the <b>Akumo Platform features</b>. Thus the nexts wiki's topics are divided in the way to present the Akumos Core API.
+We decided used a practical approach to showing the Core API, thus the next topic on this wiki is a bunch of examples following by a short description of it. Enjoy.
 <p>
