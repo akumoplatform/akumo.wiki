@@ -10,9 +10,6 @@ Any feedback could be made by email:
 <p>
 <b><i>akumoplatform@gmail.com</i></b>
 
-<p>
-Topics covered on example section:
 
-</p>
 
 
