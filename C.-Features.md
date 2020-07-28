@@ -19,6 +19,44 @@ And then run the following command:
 akumo --statement:"hello()"
 ```
 
+### Require
+
+The Akumo Core API make using of CommonJS to import/require files. Therefore we need firstly create a file which hold the functions that we need reuse. So save the bellow content in a file named import.js:
+
+```javascript
+exports.hello = function() {
+    Console.log('The CommonJS require works well!')
+}
+
+exports.doTheSame = function() {
+   Console.log('The CommonJS require AGAIN works well!')
+}
+
+```
+
+Then to test create a new file where we'll require the above script. See:
+
+```javascript
+const x = require('/Users/guest/Documents/import.js')
+x.hello();
+x.doTheSame();
+
+```
+
+### Using Java Code
+
+We can mixing Java code within our script. See a few examples:
+
+```javascript
+java.lang.System.out.println('hello java');
+
+var frame = new javax.swing.JFrame("Akumo with Java");
+frame.setSize(200,300);
+frame.setVisible(true);
+
+```
+
+
 ### Core API
 
 We decided used a practical approach to showing how Core API works, thus the next topic on this wiki is a bunch of examples following by a short description of it. Enjoy.
