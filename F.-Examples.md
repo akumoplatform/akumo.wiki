@@ -18,6 +18,7 @@ To https is very similar whit the above example. See:
 var https = https().url('https://github.com');
 
 var response = https.get();
+
 Console.log(response);
 
 ``` 
