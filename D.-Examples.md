@@ -116,7 +116,11 @@ wait(2000000);
 We can mixing Java code within our script like this:
 
 ```javascript
+java.lang.System.out.println('hello java');
 
+var frame = new javax.swing.JFrame("Akumo with Java");
+frame.setSize(200,300);
+frame.setVisible(true);
 
 ```
 
