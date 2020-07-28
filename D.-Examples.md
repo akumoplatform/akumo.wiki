@@ -1,6 +1,6 @@
 ### Http & Https
 
-With Akumo Core API you can easily make a http or https connection. See the below example:
+With Akumo Core API you can easily make a http or https connection. See the example:
 
 ```javascript
 //make the connection
@@ -25,7 +25,7 @@ Console.log(response);
 
 ### IO
 
-Write and read files are so simply. See the bellow example:
+Write and read files are so simply. See the example:
 
 ```javascript
 //write a file
