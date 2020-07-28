@@ -18,7 +18,7 @@ export AKUMO_HOME=<the_installation_dir>
 set AKUMO_HOME=<the_installation_dir>
 ```
 
-As we can see the value of it variable should be the Akumo Platform directory of installation. Furthermore you can put this variable on your <b>SO PATH</b> variable.
+As we can see the value of that variable should be the Akumo Platform directory of installation. Furthermore you can put this variable on your <b>SO PATH</b> variable.
 
 ```bash
 PATH=$PATH:$AKUMO_HOME
