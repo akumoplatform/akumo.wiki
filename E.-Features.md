@@ -1,8 +1,3 @@
-### Learn by Examples
-
-We decided create topics based on practical examples to present the <b>Akumo Platform features</b>. Thus the nexts wiki's topics are divided in the way to present the main features.
-<p>
-
 ### Extension
 
 Besides the Akumo Core features you can easily extends the Core API or even create your own libraries to enhancement the features.
@@ -22,6 +17,9 @@ And then run the following command:
 
 ```bash
 akumo --statement:"hello()"
-
-
 ```
+
+### Learn by Examples
+
+We decided create topics based on practical examples to present the <b>Akumo Platform features</b>. Thus the nexts wiki's topics are divided in the way to present the Akumos Core API.
+<p>
