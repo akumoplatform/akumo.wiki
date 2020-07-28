@@ -74,3 +74,52 @@ wait(20000);
 
 ```
 
+### Tasks
+
+Tasks could be used to execute parallel unit of work. Tasks run in a process apart to the main script process.
+
+
+```javascript
+var work = task(function(){
+ wait(1000);
+ Console.log('task...' + (x + 10));
+ Console.log(System.isWindows());
+
+ System.exit();
+
+});
+var x = 10;
+
+Console.log('first flow: ' + x);
+sleep();
+
+```
+Be aware that in above example we see besides the Task feature also same other important methods and classes like as System class and sleep method.
+
+### Watching a directory changing
+
+Frequently used to batch process the directories monitoring is so easy. See the example:
+
+```javascript
+var create = function(fileName){Console.log('created: ' + fileName);}
+var modify = function(fileName){Console.log('modified: ' + fileName);}
+var remove = function(fileName){Console.log('deleted: ' + fileName);}
+
+watcher(create, modify, remove, '/Users/guest/Documents');
+
+wait(2000000);
+
+```
+### Using Java
+
+We can mixing Java code within our script like this:
+
+```javascript
+
+
+```
+
+
+ 
+
+
