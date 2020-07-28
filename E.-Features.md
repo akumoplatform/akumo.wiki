@@ -21,5 +21,5 @@ akumo --statement:"hello()"
 
 ### Core API
 
-We decided used a practical approach to showing the Core API, thus the next topic on this wiki is a bunch of examples following by a short description of it. Enjoy.
+We decided used a practical approach to showing how Core API works, thus the next topic on this wiki is a bunch of examples following by a short description of it. Enjoy.
 <p>
