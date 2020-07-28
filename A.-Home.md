@@ -1,33 +1,16 @@
-## What is Akumo Platform?
+## Akumo Platform Wiki
 
-The _Akumo Platform_ is an awesome and new way to _create_, _automate_ and _test_ **Microservices** and **Enterprise applications**. 
-
-The platform supply a language based on Java Script to create scripts that could access database, docker, create multithreads processing, monitoring directories and others tasks. 
+The propose of this Wiki is help on understanding of <b>Akumo Platform</b> it means here we found topics that range since how install the platform till examples of use.
 <p>
-In the background, Akumo use Java in a transparent way to support scripts realize complex tasks. But basically Akumo's script language is JavaScript.
+Besides this wiki we suggest that you see the <b>documentation</b> and <b>examples</b> on the repository.
 </p>
-Moreover the Platform is so easy to extend and reuse, by the way all technology was developed thinking on three main features:
+<p>
+Any feedback could be made by email:
+</p>
+<p>
+<b><i>akumoplatform@gmail.com</i></b>
 
-1. Simplicity
-1. Reusability
-1. Extensibility
+<p>
+Tópics:
+</p>
 
-## Why Akumo Plataform?
-
-Akumo give you the possibility to save a lot the time of development, maintenance and running tests.
-As we see above the three pillars: Simplicity, Reusability and Extensibility will delivery all advantages of easily building complex automation or even systems to accomplish tasks as: 
-* test microservices environment
-* automation of process
-* stress tests
-* measuring performance
-* test functional behavior
-* scheduling tasks
-
-The better is reach all those features using a simple and powerful approach.
-
-## Where to learn more?
-
-To learn more we suggest looking at this three sources:
-* Its wiki itself
-* The **example** folder in akumo's installation directory
-* The API's documentation at **<AKUMO_HOME>/doc** folder in akumo's installation directory 
