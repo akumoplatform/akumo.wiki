@@ -3,7 +3,7 @@
 One key feature of Akumo is how easily you can extends or creating you own customize API.
 <p>
 
-Whether your intend is create a global scope API then put it on <b>/ext</b> directory on AKUMO_HOME (installation directory). Otherwise put the code on <b>/ext</b> directory on ROOT directory of each project whom you want add the API access.
+Whether your intend is create a global scope API then put it on <b>/ext</b> directory on AKUMO_HOME (installation directory). Otherwise put the code on <b>/ext</b> directory on ROOT directory of each project which you want add the API access.
 <p>
 To show you how easy is extend or create your API see the simple example bellow:
 
