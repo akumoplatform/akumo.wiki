@@ -1,6 +1,6 @@
 # Creating your own API
 
-One of key feature of Akumo is how easily you can extends or creating you own customize API.
+One key feature of Akumo is how easily you can extends or creating you own customize API.
 <p>
 
 Whether your intend is create a global scope API then put our it on <b>/ext</b> directory on AKUMO_HOME (installation directory). Otherwise put the code on <b>/ext</b> directory on ROOT directory of each project whom you want add the API access.
