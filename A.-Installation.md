@@ -1,15 +1,15 @@
-## Download
+# Download
 
 First of all we need download the binaries. Choose the file based on Operation System, nowadays we have three options: 
 <p>
 <b>
-Mac<br>
-Linux<br>
-Windows<br>
+<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-mac-v0.0.1.tar.gz">Mac</a><br>
+<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-linux-v0.0.1.tar.gz">Linux</a><br>
+<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-win-v0.0.1.zip">Windows</a><br>
 </b>
 </p>
 
-After downloaded decompress the file and we also suggested the creation of a environment variable named:
+After downloaded and decompress the file we suggested the creation of a environment variable named AKUMO_HOME, see the code bellow:
 
 ```bash
 export AKUMO_HOME=<the_installation_dir>
@@ -18,7 +18,7 @@ export AKUMO_HOME=<the_installation_dir>
 set AKUMO_HOME=<the_installation_dir>
 ```
 
-As we can see the value of that variable should be the Akumo Platform directory of installation. Furthermore you can put this variable on your <b>SO PATH</b> variable.
+As we can see the value of that variable should be the Akumo Platform installation directory. Furthermore you can put this variable on your <b>PATH</b> variable, doing it you'll be capable to call akumo executable file anywhere in your SO.
 
 ```bash
 PATH=$PATH:$AKUMO_HOME
@@ -53,7 +53,7 @@ the binaries folder.<br><br>
 <b>/conf</b>: 
 the configuration files.<br><br>
 <b>/ext</b>: 
-the place to put the extension files.<br><br>
+the place to put the global scope extension files.<br><br>
 <b>/include</b>: 
 the native code auxiliary files using by platform.<br><br>
 <b>/lib</b>: 
@@ -65,4 +65,8 @@ The executable file is the entry point to running scripts and others features of
 </p>
 <p>
 In its turn the <b>/ext</b> folder is the place where you'll put yours own <b>.js</b> files to extend the API. Thus on the bootstrap all files placed there will be <b>loaded along the Akumo core scripts</b>.
+<p>
+Be aware that /ext folder has global scope whether you are looking for local or per project extension files you need use the /ext directory of your project instead of use the /ext directory of akumo's installation.
+<p>
+To know more about projects scope look at <a href="https://github.com/akumoplatform/akumo/wiki/B.-Running">running</a> wiki page.
 
