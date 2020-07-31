@@ -3,8 +3,8 @@
 First of all we need download the binaries. Choose the file based on Operation System, nowadays we have three options: 
 <p>
 <b>
-<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-mac-v0.0.1.tar.gz">Mac</a><br>
-<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-linux-v0.0.1.tar.gz">Linux</a><br>
+<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-mac.tar.gz">Mac</a><br>
+<a href="https://github.com/akumoplatform/akumo/raw/master/akumo-linux.tar.gz">Linux</a><br>
 <a href="https://github.com/akumoplatform/akumo/raw/master/akumo-win.zip">Windows</a><br>
 </b>
 </p>
