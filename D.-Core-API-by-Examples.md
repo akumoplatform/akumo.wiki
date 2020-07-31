@@ -39,6 +39,13 @@ Console.log(content);
 
 ```
 
+The backslash need be escaping on Windows like this:
+
+```javascript
+IO.write().content('hello World').path('C:\\guest\\Documents\\test.txt').exec();
+
+```
+
 ### Process
 
 We can running any OS process just passing the right parameters. See how simple this is:
