@@ -26,14 +26,14 @@ Then execute:
 <b><i>Window</i></b>
 
 ```bash
-exe.bat run --input:C:\somefolder\hello.js
+exe.bat --input:C:\somefolder\hello.js
 ```
 So for windows users always need start the platform by the 'exe.bat' file instead of akumo file.
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo run --input:/Users/somefolder/hello.js
+./akumo --input:/Users/somefolder/hello.js
 
 ```
 
@@ -47,13 +47,13 @@ Now we'll see how run a script by statement, therefore we need run the following
 <b><i>Window</i></b>
 
 ```bash
-exe.bat run --statement:"Console.log('hello world!');"
+exe.bat --statement:"Console.log('hello world!');"
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo run --statement:"Console.log('hello world!');"
+./akumo --statement:"Console.log('hello world!');"
 
 ```
 
