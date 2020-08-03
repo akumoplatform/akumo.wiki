@@ -28,7 +28,7 @@ Then execute:
 ```bash
 exe.bat run --input:C:\somefolder\hello.js
 ```
-So for windows users always need start the platform by the 'exe.bat' file.
+So for windows users always need start the platform by the 'exe.bat' file instead of akumo file.
 
 <b><i>Like Unix</i></b>
 
