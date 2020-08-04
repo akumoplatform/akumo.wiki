@@ -19,6 +19,25 @@ And then run the following command:
 akumo --statement:"hello()"
 ```
 
+### Import
+
+To import a .js file inside another one use the Import class. This class has to main methods to import either based on relative path and to import by a absolute path. See the examples:
+
+```bash
+Import.abs('/Users/guest/import.js');
+
+Import.rel('import.js');
+
+```
+
+Be aware that relative means that the root of path is based on 'user.dir' and if in this 'user.dir' directory there is a file named 'akumo.json' (akumo project file) then the lookup by the file will following this rule:
+
+```bash
+'user.dir' + '/script' (the akumo project pattern to store scripts)
+
+```
+Otherwise, if there won't a akumo.json file the lookup will be just from 'user.dir' directory.
+
 ### Require
 
 The Akumo Core API make using of CommonJS to import/require files. Therefore we need firstly create a file which hold the functions that we need reuse. So save the bellow content in a file named import.js:
