@@ -26,9 +26,9 @@ Then execute:
 <b><i>Window</i></b>
 
 ```bash
-akumo.bat --input:C:\somefolder\hello.js
+akumo.exe --input:C:\somefolder\hello.js
 ```
-So for windows users always need start the platform by the 'akumo.bat' file instead of akumo file.
+For windows user there is one akumo.bat file also, it is cause to run the akumo.exe is mandatory has netCore installed (<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a>), so you can running just using .bat file also.
 
 <b><i>Like Unix</i></b>
 
