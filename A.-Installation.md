@@ -9,7 +9,7 @@ First of all we need download the binaries. Choose the file based on Operation S
 </b>
 </p>
 
-After downloaded and decompress the file we suggested the creation of a environment variable named AKUMO_HOME, see the code bellow:
+After downloaded and decompress the file we suggested the creation of an environment variable named AKUMO_HOME. This variable need has the value of root installation directory (where we find the akumo (<i>.ex</i>) binary file). <b>For windows users is mandatory set the AKUMO_HOME variable</b>, see the code bellow:
 
 ```bash
 export AKUMO_HOME=<the_installation_dir>
@@ -41,6 +41,8 @@ AKUMO_HOME
    -- /conf
   |
    -- /ext
+     |
+      __ /java
   |
    -- /include
   |
@@ -53,7 +55,7 @@ the binaries folder.<br><br>
 <b>/conf</b>: 
 the configuration files.<br><br>
 <b>/ext</b>: 
-the place to put the global scope extension files.<br><br>
+the place to put the global scope extension files. The root place directory place is for .js files and /java is for java extensions. <b>By the way, java extensions just work with global scope.</b><br><br>
 <b>/include</b>: 
 the native code auxiliary files using by platform.<br><br>
 <b>/lib</b>: 
