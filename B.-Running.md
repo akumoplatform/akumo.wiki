@@ -15,7 +15,7 @@ Console.log('hello world!');
 Save this file as <b>.js</b>(eg. hello.js) extension.
 <p>
 
-To run the script open a terminal and navigate to your <HOME_AKUMO> directory:
+To run the script open a terminal and navigate to your <AKUMO_HOME> directory:
 
 ```bash
 cd <AKUMO_HOME>
