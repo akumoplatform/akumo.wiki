@@ -26,7 +26,7 @@ Then execute:
 <b><i>Window</i></b>
 
 
-For windows users running the akumo.exe file either download the self-contained file version or download the normal version file but will be mandatory has netCore installed (<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a>).
+Windows users has two ways to running akumo.exe file. The first one is download the self-contained file version . The second way is download the normal version file but then will be mandatory has netCore installed (<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a>).
 
 ```bash
 akumo.exe --input:C:\somefolder\hello.js
