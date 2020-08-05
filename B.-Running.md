@@ -25,10 +25,11 @@ Then execute:
 <p>
 <b><i>Window</i></b>
 
+For windows users run akumo.exe is mandatory has netCore installed (<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a>).
+
 ```bash
 akumo.exe --input:C:\somefolder\hello.js
 ```
-For windows user there is one akumo.bat file also, it is cause to run the akumo.exe is mandatory has netCore installed (<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a>), so you can running just using .bat file also.
 
 <b><i>Like Unix</i></b>
 
@@ -47,7 +48,7 @@ Now we'll see how run a script by statement, therefore we need run the following
 <b><i>Window</i></b>
 
 ```bash
-akumo.bat --statement:"Console.log('hello world!');"
+akumo.exe --statement:"Console.log('hello world!');"
 ```
 
 <b><i>Like Unix</i></b>
