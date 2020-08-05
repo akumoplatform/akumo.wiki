@@ -22,18 +22,14 @@ To see examples of 'js' extensions look at <a href="https://github.com/akumoplat
      
 <p>
 
-To extend or add Java libraries you need first of all, create the jar (along module.info) and editing the <b>'AKUMO_HOME/conf/akumo.properties'</b> file. So look at this <a href="https://github.com/akumoplatform/akumo-commons">repository</a> (akumo-commons) to see how simple is a java extension and see bellow to check an example of configuration on 'akumo.properties':
+To extend or add Java libraries you need first of all, create the jar and editing the <b>'AKUMO_HOME/conf/akumo.properties'</b> file. So look at this <a href="https://github.com/akumoplatform/akumo-commons">repository</a> (akumo-commons) to see how simple is a java extension. See bellow to check an example of configuration on 'akumo.properties':
 
 ```bash
-# all keys starting by 'args' will be put on bootstrap's arguments command line.
-# --add-modules put here the custom module (a .jar along module-info.class)
-args.vm.module.path=--add-modules akumo.commons
-# and then open the module to 'com.akumo' module
-args.vm.commons=--add-opens akumo.commons/com.akumo.commons=com.akumo
+args.class.path=--class-path /home/akumo-commons-1.0.0.jar
 
 ```
 
-Following the above steps you'll be capable to call any Java class in yours scripts.
+Following the above steps you'll be capable to call any customize Java class in yours scripts.
 
 ### Import
 
