@@ -6,6 +6,8 @@ First of all we need download the binaries. Choose the file based on Operation S
 <a href="https://github.com/akumoplatform/akumo/raw/master/bin/mac/akumo-mac.tar.gz">Mac</a><br>
 <a href="https://github.com/akumoplatform/akumo/raw/master/bin/linux/akumo-linux.tar.gz">Linux</a><br>
 <a href="https://github.com/akumoplatform/akumo/raw/master/bin/win/akumo-win.zip">Windows</a><br>
+<a href="https://github.com/akumoplatform/akumo/blob/master/bin/win/akumo-win-self.zip">Windows-self-contained</a><br>
+
 </b>
 </p>
 
