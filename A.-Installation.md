@@ -9,16 +9,7 @@ First of all we need download the binaries. Choose the file based on Operation S
 </b>
 </p>
 
-After downloaded and decompress the file we suggested the creation of an environment variable named AKUMO_HOME. This variable need has the value of root installation directory (where we find the akumo (<i>.ex</i>) binary file). <b>For windows users is mandatory set the AKUMO_HOME variable</b>, see the code bellow:
-
-```bash
-export AKUMO_HOME=<the_installation_dir>
-
-# windows users
-set AKUMO_HOME=<the_installation_dir>
-```
-
-As we can see the value of that variable should be the Akumo Platform installation directory. Furthermore you can put this variable on your <b>PATH</b> variable, doing it you'll be capable to call akumo executable file anywhere in your SO.
+After downloaded and decompress the file we suggested put the installation Akumo's directory(AKUMO_HOME) on <b>PATH</b> variable, doing it you'll be capable to call akumo executable file anywhere in your SO.
 
 ```bash
 PATH=$PATH:$AKUMO_HOME
