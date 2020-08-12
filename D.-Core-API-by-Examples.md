@@ -9,7 +9,7 @@ var http = http().url('http://example.com/');
 //make request and storing the result
 var response = http.get();
 
-Console.log(response);
+console.log(response);
 
 ``` 
 To https is very similar whit the above example. See:
@@ -19,7 +19,7 @@ var https = https().url('https://github.com');
 
 var response = https.get();
 
-Console.log(response);
+console.log(response);
 
 ``` 
 
@@ -35,7 +35,7 @@ IO.write().content('hello World').path('/Users/guest/Documents/test.txt').exec()
 var content = IO.read().path('/Users/guest/Documents/test.txt').exec();
 
 //showing the content
-Console.log(content);
+console.log(content);
 
 ```
 
@@ -54,15 +54,15 @@ We can running any OS process just passing the right parameters. See how simple 
 
 var processVar = process();
 var result = processVar.args(['ls','-la']).base('/Users').exec();
-Console.log(result.raw);
+console.log(result.raw);
 
 var see = process().args(['java','-version']).type('x').exec();
-Console.log(see.raw);
+console.log(see.raw);
 
 //pay attention here you need have the print.jnlp in /Users dir
 var processVar = process();
 var result = processVar.args(['javaws','print.jnlp']).base('/Users').exec();
-Console.log(result.raw);
+console.log(result.raw);
 
 ```
 
@@ -73,8 +73,8 @@ To schedule a work use the code bellow:
 ```javascript
 var processVar = process().args(['ls','-la']);
 
-var success = function(result){Console.log('success: ' + result);}
-var error = function(result){Console.log('error: ' + result);}
+var success = function(result){console.log('success: ' + result);}
+var error = function(result){console.log('error: ' + result);}
 
 schedule(success, error, 1000, processVar);
 
@@ -90,15 +90,15 @@ Tasks could be used to execute parallel unit of work. Tasks run in a process apa
 ```javascript
 var work = task(function(){
  wait(1000);
- Console.log('task...' + (x + 10));
- Console.log(System.isWindows());
+ console.log('task...' + (x + 10));
+ console.log(System.isWindows());
 
  System.exit();
 
 });
 var x = 10;
 
-Console.log('first flow: ' + x);
+console.log('first flow: ' + x);
 sleep();
 
 ```
@@ -109,9 +109,9 @@ Be aware that in above example we see besides the Task feature also same other i
 Frequently used to batch process the directories monitoring is so easy. See the example:
 
 ```javascript
-var create = function(fileName){Console.log('created: ' + fileName);}
-var modify = function(fileName){Console.log('modified: ' + fileName);}
-var remove = function(fileName){Console.log('deleted: ' + fileName);}
+var create = function(fileName){console.log('created: ' + fileName);}
+var modify = function(fileName){console.log('modified: ' + fileName);}
+var remove = function(fileName){console.log('deleted: ' + fileName);}
 
 watcher(create, modify, remove, '/Users/guest/Documents');
 
