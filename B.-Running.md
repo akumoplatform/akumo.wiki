@@ -8,7 +8,7 @@ We've three ways to run a script: <b>by file</b>, <b>by statement</b> or <b>by p
 Firstly we'll create a simple script file with the content bellow:
 
 ```bash
-Console.log('hello world!');
+console.log('hello world!');
 
 ```
 
@@ -46,13 +46,13 @@ Now we'll see how run a script by statement, therefore we need run the following
 <b><i>Window</i></b>
 
 ```bash
-akumo.exe --statement:"Console.log('hello world!');"
+akumo.exe --statement:"console.log('hello world!');"
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo --statement:"Console.log('hello world!');"
+./akumo --statement:"console.log('hello world!');"
 
 ```
 
@@ -94,11 +94,11 @@ Its file represents all project's information. The content of this file is like 
   "scripts": [
     {
       "key": "start",
-      "value": "Console.log('Starting...');"
+      "value": "console.log('Starting...');"
     },
     {
       "key": "version",
-      "value": "Console.log('Akumo Platform - v0.0.1');"
+      "value": "console.log('Akumo Platform - v0.0.1');"
     },
     {
       "key": "example",
