@@ -22,14 +22,9 @@ To see examples of 'js' extensions look at <a href="https://github.com/akumoplat
      
 <p>
 
-To extend or add Java libraries you need first of all, create the jar and editing the <b>'AKUMO_HOME/conf/akumo.properties'</b> file. So look at this <a href="https://github.com/akumoplatform/akumo-commons">repository</a> (akumo-commons) to see how simple is a java extension. See bellow to check an example of configuration on 'akumo.properties':
+To extend or add Java libraries you need first of all, create the jar based on akumo-commons project( <a href="https://github.com/akumoplatform/akumo-commons">akumo-commons</a> ). Use the akumo-annotations to build your own classes and objects, take a look on this project (<a href="https://github.com/akumoplatform/akumo-utils">akumo-utils</a>).
 
-```bash
-args.class.path=--class-path /home/akumo-commons-1.0.0.jar
 
-```
-
-Following the above steps you'll be capable to call any customize Java class in yours scripts.
 
 ### Import
 
