@@ -22,8 +22,19 @@ To see examples of 'js' extensions look at <a href="https://github.com/akumoplat
      
 <p>
 
-To extend or add Java libraries you need first of all, create the jar based on akumo-commons project( <a href="https://github.com/akumoplatform/akumo-commons">akumo-commons</a> ). Use the akumo-annotations to build your own classes and objects, take a look on this project (<a href="https://github.com/akumoplatform/akumo-utils">akumo-utils</a>).
+To extend or add Java libraries you need first of all, create the jar based on akumo-commons project( <a href="https://github.com/akumoplatform/akumo-commons">akumo-commons</a> ). Use the akumo-annotations to build your own classes and objects, take a look on this project (<a href="https://github.com/akumoplatform/akumo-utils">akumo-utils</a>). Making it you'll be capable to write something like the code bellow:
 
+```javascript
+
+//DateService class has the @AkumoClass annotation.
+let date = new DateService();
+
+//the PropertiesService class has the @AkumoObject annotation.
+let propertiesInstance =properties.from('test.properties', true);
+console.log(propertiesInstance.getProperty('test'))
+
+```
+<p>
 
 
 ### Import
