@@ -7,7 +7,7 @@ Therefore create a file named <i>myfunc.js</i> with this content:
 
 ```javascript
 function hello(){
- Console.log('hello world!');
+ console.log('hello world!');
 
 }
 ```
@@ -51,11 +51,11 @@ The Akumo Core API make using of CommonJS to import/require files. Therefore we 
 
 ```javascript
 exports.hello = function() {
-    Console.log('The CommonJS require works well!')
+    console.log('The CommonJS require works well!')
 }
 
 exports.doTheSame = function() {
-   Console.log('The CommonJS require AGAIN works well!')
+   console.log('The CommonJS require AGAIN works well!')
 }
 
 ```
