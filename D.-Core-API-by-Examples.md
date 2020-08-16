@@ -1,3 +1,29 @@
+### Reading user's input
+
+To read user's input just use the code bellow:
+
+```javascript
+read('How old are you?');
+
+``` 
+
+### Interactive mode
+
+To read input as lines and handler each one of theses lines:
+
+```javascript
+scan(listener);
+
+function listener(msg){
+    if (msg === 'exit'){
+        System.exit();
+    } else {
+        console.log('echo:' + msg);
+    }
+}
+
+```
+
 ### Http & Https
 
 With Akumo Core API you can easily make a http or https connection. See the example:
