@@ -3,6 +3,8 @@
 So debugging script's is easy like all the other features on the platform. Firstly create a file with the following content:
 
 ```javascript
+console.log('starting script..');
+
 let x = 7;
 let y = 4;
 
