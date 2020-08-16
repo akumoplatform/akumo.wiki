@@ -10,7 +10,7 @@ Just call the akumo executable file without any parameter:
 ```bash
 > akumo 
 > #akumo interactive mode
-> console.log('hello world!')
+> console.log('hello world\!')
 
 ```
 
