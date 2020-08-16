@@ -29,8 +29,6 @@ AKUMO_HOME
    -- akumo
   |
    -- /bin 
-  | 
-   -- /conf
   |
    -- /ext
      |
@@ -41,11 +39,9 @@ AKUMO_HOME
    -- /lib
 ````
 <b>akumo</b>: 
-the executable file.<br><br>
+the executable file, for windows user this file has the .exe extension.<br><br>
 <b>/bin</b>: 
 the binaries folder.<br><br>
-<b>/conf</b>: 
-the configuration files.<br><br>
 <b>/ext</b>: 
 the place to put the global scope extension files. The root place directory place is for .js files and /java is for java extensions. <b>By the way, java extensions just work with global scope.</b><br><br>
 <b>/include</b>: 
@@ -53,7 +49,7 @@ the native code auxiliary files using by platform.<br><br>
 <b>/lib</b>: 
 libraries used by platform.<br><br>
 
-Among this directories and file the two most important for the user are the executable file (akumo) and the /ext folder.
+The windows installation there is slightly different cause there are a bunch of additional .dll files. Among this directories and file the two most important for the user are the executable file (akumo) and the /ext folder.
 <p>
 The executable file is the entry point to running scripts and others features of the platform.
 </p>
