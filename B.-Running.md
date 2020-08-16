@@ -85,8 +85,7 @@ We can organize our scripts with a project scope. To do that we need firstly cre
 
 ```javascript
 akumo --create:"My project"
-//or
-akumo -c:"My project"
+
 
 ```
 The parameter for <b>--create</b> command is the title or name of project itself. After running the command we can see that Akumo had created all project's structure like as this:
