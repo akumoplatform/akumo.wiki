@@ -8,7 +8,16 @@ We've four ways to run a script: <b>interactive</b>, <b>by file</b>, <b>by state
 Just call the akumo executable file without any parameter:
 
 ```bash
-akumo "console.log('hello world!')"
+> akumo 
+> #akumo interactive mode
+> console.log('hello world!')
+
+```
+
+To ending the interactive mode type: 
+
+```bash
+> exit
 
 ```
 
@@ -59,17 +68,14 @@ Now we'll see how run a script by statement, therefore we need run the following
 <b><i>Window</i></b>
 
 ```bash
-akumo.exe --statement:"console.log('hello world!');"
-//or
-akumo.exe -s:"console.log('hello world!');"
+akumo.exe console.log('hello world!')
+
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo --statement:"console.log('hello world!');"
-//or
-./akumo -s:"console.log('hello world!');"
+./akumo "console.log('hello world!')"
 
 ```
 
