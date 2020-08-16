@@ -10,7 +10,7 @@ Just call the akumo executable file without any parameter:
 ```bash
 > akumo 
 > #akumo interactive mode
-> console.log('hello world\!')
+> console.log('hello world!')
 
 ```
 
@@ -68,14 +68,14 @@ Now we'll see how run a script by statement, therefore we need run the following
 <b><i>Window</i></b>
 
 ```bash
-akumo.exe console.log('hello world!')
+akumo.exe console.log('hello world')
 
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo "console.log('hello world!')"
+./akumo "console.log('hello world\!')"
 
 ```
 
