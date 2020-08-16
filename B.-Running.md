@@ -1,7 +1,16 @@
 # Running scripts
 
-We've three ways to run a script: <b>by file</b>, <b>by statement</b> or <b>by project</b>.
+We've four ways to run a script: <b>interactive</b>, <b>by file</b>, <b>by statement</b> or <b>by project</b>.
 <p>
+
+## Interactive
+
+Just call the akumo executable file without any parameter:
+
+```bash
+akumo "console.log('hello world!')"
+
+```
 
 ## By file
 
@@ -27,12 +36,16 @@ Then execute:
 
 ```bash
 akumo.exe --input:C:\somefolder\hello.js
+//or 
+akumo.exe -i:C:\somefolder\hello.js
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
 ./akumo --input:/Users/somefolder/hello.js
+//or
+./akumo -i:/Users/somefolder/hello.js
 
 ```
 
@@ -47,12 +60,16 @@ Now we'll see how run a script by statement, therefore we need run the following
 
 ```bash
 akumo.exe --statement:"console.log('hello world!');"
+//or
+akumo.exe -s:"console.log('hello world!');"
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
 ./akumo --statement:"console.log('hello world!');"
+//or
+./akumo -s:"console.log('hello world!');"
 
 ```
 
@@ -62,6 +79,8 @@ We can organize our scripts with a project scope. To do that we need firstly cre
 
 ```javascript
 akumo --create:"My project"
+//or
+akumo -c:"My project"
 
 ```
 The parameter for <b>--create</b> command is the title or name of project itself. After running the command we can see that Akumo had created all project's structure like as this:
