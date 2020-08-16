@@ -16,7 +16,7 @@ Then save it file on <i>/ext</i> Akumo installation directory.
 And then run the following command:
 
 ```bash
-akumo --statement:"hello()"
+akumo --s:"hello()"
 ```
 To see examples of 'js' extensions look at <a href="https://github.com/akumoplatform/akumo-js">repository</a> (akumo-commons).
      
