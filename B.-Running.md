@@ -46,13 +46,13 @@ Then execute:
 ```bash
 akumo.exe --input:C:\somefolder\hello.js
 //or 
-akumo.exe -i:C:\somefolder\hello.js
+akumo.exe -i:"C:\somefolder with space\hello.js"
 ```
 
 <b><i>Like Unix</i></b>
 
 ```bash
-./akumo --input:/Users/somefolder/hello.js
+./akumo --input:"/Users/somefolder with space/hello.js"
 //or
 ./akumo -i:/Users/somefolder/hello.js
 
