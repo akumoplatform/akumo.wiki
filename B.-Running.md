@@ -14,6 +14,29 @@ Just call the akumo executable file without any parameter:
 
 ```
 
+Another example of running interactive way:
+
+```javascript
+#akumo interactive mode
+function hello(msg){console.log(msg);};
+let msg = 'hello world!';
+hello(msg)
+
+#after 'enter' the output should be seems as this
+hello world!
+
+```
+Therefore, as we can see above, on interactive mode if the line ending with ";" then the line content will be stored in the context of one interactive session, and it content will be interpreted just on the next line ending without ";". <br>
+
+So see the example bellow to understanding how clean a context on interactive mode:
+
+```javascript
+context.clean()
+
+```
+
+Using the above command we can clean all variables and methods regards a one interactive session.
+
 To ending the interactive mode type: 
 
 ```bash
