@@ -189,7 +189,7 @@ Now we'll see an example of <b>runners elements</b>. Run the command bellow:
 
 ```bash
 #always run the akumo executable in na dir where there is a akumo.json file
-akumo --run:start
+akumo --run:version
 
 #the result will be something like this
 Starting...
