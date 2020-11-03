@@ -36,40 +36,6 @@ PATH=$PATH:$AKUMO_HOME
 PATH=%PATH%;%AKUMO_HOME%
 ```
 
-### Structure
-
-After decompress you'll see the follow structure:
-
-```bash
-AKUMO_HOME
-  |
-   -- akumo
-  |
-   -- /bin 
-  |
-   -- /ext
-     |
-      __ /java
-  |
-   -- /lib
-     |
-      __ /js
-````
-<b>akumo</b>: 
-the executable file, for windows user this file has the .exe extension.<br><br>
-<b>/bin</b>: 
-the binaries folder.<br><br>
-<b>/ext</b>: 
-extension files. The root is for .js files and /java is for java extensions.<br><br>
-<b>/lib</b>: 
-libraries used by platform and the directory /js is to javascript libraries extensions.<br><br>
-<p>
-The executable file is the entry point to running scripts and others features of the platform.
-</p>
-<p>
-In its turn the <b>/ext</b> folder is the place where you'll put yours own <b>.js</b> files to extend the API. Thus on the bootstrap all files placed there will be <b>loaded along the Akumo core scripts</b>. The first file extension to be loaded is the named 'engine.js'. It file contains the scripts needed to help running the commons java library.
-<p>
-
 # Running scripts
 
 We've three ways to run a script: <b>interactive</b>, <b>by file</b> and <b>by statement</b>.
